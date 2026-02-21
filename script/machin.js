@@ -25,7 +25,6 @@ function showOnly(id) {
     const history = document.getElementById("history");
     const transferMoney = document.getElementById("transferMoney");
 
-
     addMoney.classList.add("hidden");
     cashOut.classList.add("hidden");
     history.classList.add("hidden");
@@ -37,9 +36,7 @@ function showOnly(id) {
 }
 
 function history(section, amount) {
-
-    const history = document.getElementById("history-container");
-
+        const history = document.getElementById("history-container");
     const newHistory = document.createElement("div");
     newHistory.innerHTML = `<div class="tarnsaction-card p-5 bg-base-300  rounded-xl">
             ${section} Success 
